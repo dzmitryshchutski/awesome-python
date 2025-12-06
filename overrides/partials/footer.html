@@ -1,0 +1,24 @@
+{% import "partials/language.html" as lang %}
+
+<footer class="md-footer">
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+      <div class="md-footer-copyright">
+        <span>© {{ config.site_name }}.</span>
+        <span>
+          Built with
+          <a href="https://www.mkdocs.org" target="_blank" rel="noopener">MkDocs</a>
+          and
+          <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">Material for MkDocs</a>.
+        </span>
+      </div>
+
+      <div class="md-footer-social">
+        {% if config.extra.social %}
+          {% include "partials/social.html" %}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</footer>
+

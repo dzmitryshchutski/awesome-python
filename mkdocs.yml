@@ -6,6 +6,7 @@ repo_name: vinta/awesome-python
 repo_url: https://github.com/vinta/awesome-python
 theme:
   name: material
+  custom_dir: overrides
   palette:
     primary: red
     accent: pink
